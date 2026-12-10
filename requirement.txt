@@ -1,0 +1,6 @@
+pandas
+matplotlib
+arch
+statsmodels
+jupyter
+notebook
